@@ -1,0 +1,25 @@
+# Model weights (too large for version control)
+*.h5
+
+# Training data
+MP_Data/
+
+# TensorBoard logs
+Logs/
+
+# Keypoint files
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+.venv/
